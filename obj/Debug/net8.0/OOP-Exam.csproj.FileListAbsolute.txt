@@ -1,0 +1,14 @@
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\OOP-Exam.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\OOP-Exam.AssemblyInfoInputs.cache
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\OOP-Exam.AssemblyInfo.cs
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\OOP-Exam.csproj.CoreCompileInputs.cache
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\bin\Debug\net8.0\OOP-Exam.exe
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\bin\Debug\net8.0\OOP-Exam.deps.json
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\bin\Debug\net8.0\OOP-Exam.runtimeconfig.json
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\bin\Debug\net8.0\OOP-Exam.dll
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\bin\Debug\net8.0\OOP-Exam.pdb
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\OOP-Exam.dll
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\refint\OOP-Exam.dll
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\OOP-Exam.pdb
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\OOP-Exam.genruntimeconfig.cache
+D:\Route Tasks\OOPExam\OOP-Exam\OOP-Exam\obj\Debug\net8.0\ref\OOP-Exam.dll
